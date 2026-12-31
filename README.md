@@ -47,6 +47,10 @@ Business jargon → plain language:
 - moving forward → next
 - double down → commit
 
+Dead-metaphor clichés: bridge the gap, move the needle, end state, steady state, necessary evil, the long game, table stakes, north star, boil the ocean, low-hanging fruit. These are the consulting-deck idioms that survive the jargon pass because each word is ordinary. They read as filler even when the subject is a person. Say the literal thing: "bridge the gap" → "cover demand until the chargers are wired."
+
+Over-precise numbers in prose. An exact unrounded figure in a sentence reads as a machine paste: "47,205 trips" or "a 61.54% cut." Round in prose, with a k/M/B suffix where it helps (47.2k, ~62%), and keep the exact figure in a footnote or the underlying data. This is not the same as inventing precision off a chart (see Factual discipline); it is flaunting precision the sentence does not need. Percentages keep the source's precision.
+
 ## Patterns to cut
 
 **Throat-clearing openers.** "Here's the thing," "Here's what I mean," "Let me be clear," "I'll be honest," "The uncomfortable truth is." Cut them and state the point.
@@ -54,6 +58,8 @@ Business jargon → plain language:
 **Announcing instead of showing.** "Some interesting findings on X," "This is an important lesson in Y," "A few educated guesses about Z." These tell the reader something is interesting rather than being interesting. Nobody can disagree with a label, so nobody engages. Open with the finding itself.
 
 **Binary contrasts.** "Not X. It's Y." / "The question isn't X, it's Y." / "It's not just X but Y." State Y directly.
+
+**Trailing afterthought contrast.** The reversed form of the binary, tacked onto the end: a positive statement, a comma, then "not Y." "This is a transition, not the end state." "Read it as where it settles, not a description of today." It sounds like a thoughtful qualifier, which is why it survives the first pass, but it usually just restates the positive by naming its opposite. The tell is a sentence-final comma followed by "not...". Cut the tail and end on the positive, unless the "not Y" rules out a reading the reader would actually have made. (When the contrast is substantive, "X, not Y" is fine: "invite-only, not a public sale" earns it.)
 
 **Negative listing.** "Not a X. Not a Y. A Z." Just say Z.
 
@@ -87,7 +93,7 @@ Before using a contrast word, check that both sides measure the same thing. If t
 
 **Grandiose claims.** "Game changer," "paradigm shift," "this is huge." If it's actually huge, the specifics will show it.
 
-**Em dashes.** None. Use commas or periods.
+**Em dashes.** None. Use a comma, a period, or a spaced hyphen ( - ) in their place. The spaced hyphen is the accepted substitute here; it is not a stealth em dash to hunt down.
 
 ## Factual discipline
 
@@ -110,6 +116,8 @@ Fetch the primary document. Then read it literally, watching which noun a qualif
 **False precision from charts.** Only cite values readable against a gridline, or stated as text by the author. A claimed change of 0.08 on a chart whose gridlines are 1.0 apart is invention, not measurement.
 
 **Derived figures are yours, not the source's.** If you computed it, say so. 100 minus a stated 53.6% gives 46.4%, but if the paper never prints 46.4%, don't attribute it. Prefer the number the source actually uses.
+
+**Cherry-picked or stale data passed off as current.** A real number can still mislead through its timeframe. "Rides just hit record highs" when a single month set a record but the quarter actually fell. "Empty miles are climbing" from a figure that is two quarters old. "Just," "now," and "record" are the words to check: confirm the number is both recent and representative of the trend, not the one slice that flatters the point. A true figure framed to imply the opposite of what the full series shows is a factual failure, not a rhetorical choice.
 
 ## Workflow
 
